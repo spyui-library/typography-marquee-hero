@@ -4,7 +4,7 @@ A typographic hero with scrolling text and an animated foreground card.
 
 [Live Spy UI demo](https://spyui.online/blocks/typography-marquee-hero)
 
-![Rendered neutral showcase](preview.png)
+![Rendered showcase with original media](preview-loaded.png)
 
 ## Install
 
@@ -33,10 +33,12 @@ npm install framer-motion@15.0.4
 ```tsx
 import TypographyMarqueeHero from "@/components/typography-marquee-hero";
 
-export default function Example() { return <TypographyMarqueeHero />; }
+export default function Example() {
+  return <TypographyMarqueeHero imageSrc="/demo/typography-marquee-hero/editorial.svg" />;
+}
 ```
 
-Sample content and action destinations are illustrative; use your own production copy, authorized assets and links.
+The illustrated previews use original demo-only media. Copy the included `public/demo/` folder into your project, or supply your own authorized image URLs and production links.
 
 ## Props and behavior
 
