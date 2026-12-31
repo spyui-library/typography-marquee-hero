@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "typography-marquee-hero",
+  "homepage": "https://spyui.online/blocks/typography-marquee-hero",
+  "items": [
+    {
+      "name": "typography-marquee-hero",
+      "type": "registry:block",
+      "title": "Typography Marquee",
+      "description": "A typographic hero with scrolling text and an animated foreground card.",
+      "dependencies": [
+        "framer-motion@15.0.4"
+      ],
+      "registryDependencies": [],
+      "files": [
+        {
+          "path": "components/typography-marquee-hero.tsx",
+          "type": "registry:component",
+          "target": "@components/typography-marquee-hero.tsx"
+        }
+      ]
+    }
+  ]
+}
